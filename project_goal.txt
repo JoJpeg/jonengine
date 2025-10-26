@@ -1,0 +1,4 @@
+The Jon Engine will add Interactive Capabilities to the Blender Play Mode
+Hitting the shift + cmd + spacebar will enter the interactive mode that can only be escaped by pressing escape. 
+This interactive mode will: 
+Send all Keyboard input to the

@@ -1,0 +1,59 @@
+[DEBUG] invoke: Operator invoked.
+[DEBUG] scan_python_inputs: Scanning nodes in <bpy_struct, NodesModifier("GeometryNodes") at 0x600003a14560>
+[DEBUG] scan_python_inputs: Found 7 total nodes
+[DEBUG] scan_python_inputs: Node 'Group Input' type='GROUP_INPUT'
+[DEBUG] scan_python_inputs: Node 'Group Output' type='GROUP_OUTPUT'
+[DEBUG] scan_python_inputs: Node 'Transform Geometry' type='TRANSFORM_GEOMETRY'
+[DEBUG] scan_python_inputs: Node 'PythonInput' type='GROUP'
+[DEBUG] scan_python_inputs: Group node 'PythonInput' has node_tree.name='PythonInput'
+[DEBUG] scan_python_inputs: Found PythonInput node 'PythonInput'
+[DEBUG] scan_python_inputs: Input Input Type of PythonInput connected from Group Input output index 1 (type: NodeSocketMenu, default: Mouse)
+[DEBUG] scan_python_inputs: Input Vector of PythonInput connected from Group Input output index 2 (type: NodeSocketVectorTranslation, default: [0.46000000834465027, 0.0, 0.0])
+[DEBUG] scan_python_inputs: Node 'PythonInput.001' type='GROUP'
+[DEBUG] scan_python_inputs: Group node 'PythonInput.001' has node_tree.name='PythonInput'
+[DEBUG] scan_python_inputs: Found PythonInput node 'PythonInput.001'
+[DEBUG] scan_python_inputs: Input Value of PythonInput.001 connected from Group Input output index 3 (type: NodeSocketFloat, default: 0.0)
+[DEBUG] scan_python_inputs: Node 'Vector Math' type='VECT_MATH'
+[DEBUG] scan_python_inputs: Node 'Combine XYZ' type='COMBXYZ'
+[DEBUG] scan_python_inputs: python_inputs=['PythonInput', 'PythonInput.001']
+[DEBUG] invoke: Starting modal handler and animation play.
+[DEBUG] modal: Swallowing input MOUSEMOVE NOTHING
+[DEBUG] update_python_inputs: node=PythonInput, input_type=Mouse, string_val=x
+[DEBUG] update_python_inputs: node=PythonInput, value=0
+[DEBUG] update_python_inputs: Setting modifier input Socket_1 to 0 (type: <class 'int'>)
+[DEBUG] update_python_inputs: Setting modifier input Socket_2 to (0, 0, 0.0) (type: <class 'tuple'>)
+[DEBUG] update_python_inputs: node=PythonInput.001, input_type=Key, string_val=f
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: node=PythonInput.001, value=0.0
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: Setting modifier input Socket_3 to 0.0 (type: <class 'float'>)
+[DEBUG] update_python_inputs: node=PythonInput, input_type=Mouse, string_val=x
+[DEBUG] update_python_inputs: node=PythonInput, value=0
+[DEBUG] update_python_inputs: Setting modifier input Socket_1 to 0 (type: <class 'int'>)
+[DEBUG] update_python_inputs: Setting modifier input Socket_2 to (0, 0, 0.0) (type: <class 'tuple'>)
+[DEBUG] update_python_inputs: node=PythonInput.001, input_type=Key, string_val=f
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: node=PythonInput.001, value=0.0
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: Setting modifier input Socket_3 to 0.0 (type: <class 'float'>)
+[DEBUG] modal: Swallowing input RET RELEASE
+[DEBUG] modal: Key RET released.
+[DEBUG] update_python_inputs: node=PythonInput, input_type=Mouse, string_val=x
+[DEBUG] update_python_inputs: node=PythonInput, value=0
+[DEBUG] update_python_inputs: Setting modifier input Socket_1 to 0 (type: <class 'int'>)
+[DEBUG] update_python_inputs: Setting modifier input Socket_2 to (0, 0, 0.0) (type: <class 'tuple'>)
+[DEBUG] update_python_inputs: node=PythonInput.001, input_type=Key, string_val=f
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: node=PythonInput.001, value=0.0
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: Setting modifier input Socket_3 to 0.0 (type: <class 'float'>)
+[DEBUG] update_python_inputs: node=PythonInput, input_type=Mouse, string_val=x
+[DEBUG] update_python_inputs: node=PythonInput, value=0
+[DEBUG] update_python_inputs: Setting modifier input Socket_1 to 0 (type: <class 'int'>)
+[DEBUG] update_python_inputs: Setting modifier input Socket_2 to (0, 0, 0.0) (type: <class 'tuple'>)
+[DEBUG] update_python_inputs: node=PythonInput.001, input_type=Key, string_val=f
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: node=PythonInput.001, value=0.0
+[DEBUG] is_key_pressed: key_name=f, pressed=False
+[DEBUG] update_python_inputs: Setting modifier input Socket_3 to 0.0 (type: <class 'float'>)
+[DEBUG] modal: ESC pressed, cancelling animation and exiting modal.
